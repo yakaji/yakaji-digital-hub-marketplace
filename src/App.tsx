@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
-import { auth, api, notifications, ws } from '@appdeploy/client';
+import { auth, api, notifications, ws } from './lib/appdeploy-client';
 import {
   ArrowLeft, ArrowRight, BarChart3, CheckCircle2, Clock3, Heart, ImagePlus, LayoutDashboard,
   LogIn, LogOut, Package, PlayCircle, Plus, Search, ShieldCheck, ShoppingBag, Store,
